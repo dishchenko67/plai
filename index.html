@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Плай — один день у Карпатах на кемпері 4×4</title>
+<meta name="description" content="Прокат преміальних кемперів 4×4 у Карпатах. Від туману на світанку до вогників під смереками.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://videos.pexels.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400..600&family=Nunito+Sans:opsz,wdth,wght@6..12,75..125,300..800&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="./assets/main-C9dxJI-v.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-kIIOjd1D.css">
+</head>
+<body>
+
+<!-- один кінокадр на всю сторінку: відео + туман + світло доби -->
+<canvas id="film" aria-hidden="true"></canvas>
+
+<div class="intro" id="intro" aria-hidden="true">
+  <span class="intro-clock" id="intro-clock">05:58</span>
+  <span class="caps intro-sub">Карпати · жовтень</span>
+</div>
+
+<header class="nav" id="nav">
+  <div class="nav-left">
+    <a class="logo" href="#top"><svg class="plai-mark" viewBox="-12 -172 864 190" aria-label="плай" role="img"><defs><mask id="plaiCut" maskUnits="userSpaceOnUse" x="-20" y="-180" width="900" height="220"><rect x="-20" y="-180" width="900" height="220" fill="#fff"/><path d="M 726,-92 L 804,-92 L 820,-66 L 726,-66 Z" fill="#000"/><circle cx="740" cy="-22" r="19" fill="#000"/><circle cx="808" cy="-22" r="19" fill="#000"/></mask></defs><path d="M0,0 L0,-50 A50,50 0 0 1 100,-50 L100,-24 A24,24 0 0 0 124,0 C156,0 156,-100 200,-100 L200,-24 A24,24 0 0 0 224,0 L282,0 A50,50 0 0 1 282,-100 A50,50 0 0 1 332,-50 L332,-24 A24,24 0 0 0 356,0 A24,24 0 0 0 380,-24 L380,-100 L380,-50 A50,50 0 0 0 480,-50 L480,-100 L480,-24 A24,24 0 0 0 504,0 L850,0 M332,-100 L332,-50" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><path d="M408,-146 A22,22 0 0 0 452,-146" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><path mask="url(#plaiCut)" fill="currentColor" d="M 712,-30 L 712,-96 Q 712,-106 722,-106 L 802,-106 Q 812,-106 817,-97 L 836,-62 L 836,-40 Q 836,-30 826,-30 Z"/><circle cx="740" cy="-22" r="14" fill="currentColor"/><circle cx="808" cy="-22" r="14" fill="currentColor"/></svg></a>
+    <span class="hud" id="hud" aria-hidden="true"><span class="hud-time" id="hud-time">06:40</span><span class="hud-track"><i id="hud-dot"></i></span><span class="caps hud-name" id="hud-name">Світанок</span></span>
+  </div>
+  <nav class="links">
+    <a href="#fleet">Кемпери</a>
+    <a href="#routes">Маршрути</a>
+    <a href="#how">Як це працює</a>
+  </nav>
+  <div class="nav-right">
+    <a class="btn btn-solid" href="#book">Забронювати</a>
+  </div>
+</header>
+
+<main>
+  <!-- 06:40 світанок над туманом -->
+  <section class="scene hero" id="top" data-scene="dawn" data-fog="0.12" data-time="06:40" data-name="Світанок">
+    <div class="hero-sticky">
+      <div class="hero-in">
+        <p class="caps eyebrow em">Чорногора · жовтень · 1 480 м</p>
+        <h1 class="em">Тиша, яку можна<br>орендувати</h1>
+        <p class="lead em">Преміальні кемпери 4×4. Прокидаєтесь над туманом, там, де закінчується асфальт.</p>
+        <div class="acts em">
+          <a class="btn btn-solid" href="#fleet">Обрати кемпер <i>→</i></a>
+          <a class="btn btn-line" href="#routes">Маршрути</a>
+        </div>
+      </div>
+      <div class="hero-foot em">
+        <div><span class="caps">Координати</span><b>48°09′ пн. ш. · 24°32′ сх. д.</b></div>
+        <div><span class="caps">Зараз</span><b>+4°, туман у долинах</b></div>
+        <div><span class="caps">Від</span><b>3 900 ₴ / доба</b></div>
+        <div class="scroll-hint"><span class="caps">Гортайте день</span><i></i></div>
+      </div>
+      <p class="portal-hint caps" id="portal-hint">Гортайте, щоб увійти в ранок<i></i></p>
+    </div>
+  </section>
+
+  <!-- туман піднімається: маніфест -->
+  <section class="block manifest" data-scene="dawn" data-fog="0.95" data-time="07:40" data-name="Ранок">
+    <p class="big em">Плай — це прокат кемперів 4×4 у&nbsp;Яремчі. Ви&nbsp;обираєте день, ми&nbsp;даємо машину, яка його витримає: від туману на&nbsp;світанку до&nbsp;вогників під&nbsp;смереками.</p>
+    <dl class="facts">
+      <div class="em"><dt class="caps">Кемперів</dt><dd data-count="3">3</dd></div>
+      <div class="em"><dt class="caps">Маршрутів</dt><dd data-count="5">5</dd></div>
+      <div class="em"><dt class="caps">Без розетки</dt><dd><span data-count="5">5</span> днів</dd></div>
+      <div class="em"><dt class="caps">На зв’язку</dt><dd>24/7</dd></div>
+    </dl>
+  </section>
+
+  <!-- 09:20 дорога -->
+  <section class="scene" data-scene="road" data-fog="0.08" data-time="09:20" data-name="Дорога">
+    <div class="cap">
+      <span class="caps em">09:20 · Лісовозна дорога на Боржаву</span>
+      <h2 class="em">Дорога, заради якої&nbsp;їдуть</h2>
+      <p class="em">Повний привід, високий кліренс і всесезонні шини. Там, де закінчується асфальт, усе тільки починається.</p>
+    </div>
+  </section>
+
+  <!-- 10:30 автопарк у тумані -->
+  <section class="block fleet" id="fleet" data-scene="road" data-fog="0.95" data-time="10:30" data-name="Кемпери">
+    <header class="sec-head">
+      <span class="caps em">Автопарк · 3 кемпери</span>
+      <h2 class="em">Ваш дім на ці&nbsp;дні</h2>
+    </header>
+    <div class="fleet-grid">
+      <div class="tabs em" id="tabs" role="tablist"></div>
+      <div class="fleet-body em">
+        <p class="caps f-line" id="f-line">Експедиція 4×4</p>
+        <p class="f-text" id="f-text"></p>
+        <dl class="specs" id="f-spec"></dl>
+        <div class="price">
+          <div><span class="caps">Від, за добу</span><b id="f-price">4 900 ₴</b></div>
+          <a class="btn btn-ink" href="#book" id="f-book">Бронювати <i>→</i></a>
+        </div>
+      </div>
+    </div>
+    <ul class="perks">
+      <li class="em"><b>600 Вт</b><span>сонячні панелі, п’ять днів без розетки</span></li>
+      <li class="em"><b>+21°</b><span>у салоні всю ніч, навіть коли надворі −20°</span></li>
+      <li class="em"><b>28 см</b><span>кліренс і повний привід для лісовозних доріг</span></li>
+    </ul>
+  </section>
+
+  <!-- 13:10 стоянка біля озера -->
+  <section class="scene" data-scene="lake" data-fog="0.06" data-time="13:10" data-name="Стоянка">
+    <div class="cap">
+      <span class="caps em">13:10 · Озеро під Синевирським перевалом</span>
+      <h2 class="em">Зупиняєтесь там, де&nbsp;гарно</h2>
+      <p class="em">Не там, де кемпінг чи розетка. Ми підкажемо галявини, куди не доїде звичайна машина.</p>
+    </div>
+  </section>
+
+  <!-- 15:00 маршрути -->
+  <section class="block routes" id="routes" data-scene="lake" data-fog="0.95" data-time="15:00" data-name="Маршрути">
+    <header class="sec-head">
+      <span class="caps em">Маршрути · 5 напрямків</span>
+      <h2 class="em">Куди поїхати</h2>
+      <p class="em">Ми проїхали кожен маршрут самі й знаємо, де стати на ніч. Трек з точками ночівлі видаємо разом з ключами.</p>
+    </header>
+    <ol class="rlist" id="rlist"></ol>
+  </section>
+
+  <!-- 18:10 вечір -->
+  <section class="scene" data-scene="evening" data-fog="0.06" data-time="18:10" data-name="Вечір">
+    <div class="cap">
+      <span class="caps em">18:10 · Кава біля кемпера</span>
+      <h2 class="em">Нікуди не&nbsp;поспішати</h2>
+      <p class="em">Кавоварка, плед і гірлянда вже в машині. Залишається тільки дивитися, як туман сідає в долину.</p>
+    </div>
+  </section>
+
+  <!-- 19:00 як це працює -->
+  <section class="block how" id="how" data-scene="evening" data-fog="0.95" data-time="19:00" data-name="Сутінки">
+    <header class="sec-head">
+      <span class="caps em">Як це працює</span>
+      <h2 class="em">Три кроки до тиші</h2>
+    </header>
+    <ol class="steps3">
+      <li class="em"><span class="num">01</span><h3>Обираєте кемпер і дати</h3><p>Онлайн або телефоном. Підкажемо маршрут під погоду, досвід і кількість днів.</p></li>
+      <li class="em"><span class="num">02</span><h3>Ми готуємо машину</h3><p>Заправлена, вимита, з дровами, постіллю і треком в офлайн-картах. Інструктаж займає двадцять хвилин.</p></li>
+      <li class="em"><span class="num">03</span><h3>Їдете в гори</h3><p>Забираєте в Яремчі або ми доставляємо кемпер до Івано-Франківська. На зв’язку цілодобово.</p></li>
+    </ol>
+    <div class="incl em">
+      <span class="caps">Вже в машині</span>
+      <ul><li>Постіль і пледи</li><li>Дрова і сокира</li><li>Кавоварка</li><li>Гірлянда</li><li>Офлайн-карти</li><li>Ланцюги</li><li>Starlink</li></ul>
+    </div>
+  </section>
+
+  <!-- 21:30 ніч під смереками + бронювання -->
+  <section class="scene night" data-scene="night" data-fog="0.04" data-time="21:30" data-name="Ніч">
+    <div class="cap">
+      <span class="caps em">21:30 · Під смереками</span>
+      <h2 class="em">Вечір, заради якого все&nbsp;це</h2>
+      <p class="em">Телефон можна покласти в бардачок до ранку.</p>
+    </div>
+  </section>
+
+  <section class="block book" id="book" data-scene="night" data-fog="0.5" data-time="22:30" data-name="Бронювання">
+    <div class="book-text">
+      <span class="caps em">Бронювання</span>
+      <h2 class="em">Оберіть дати.<br>Світанок за&nbsp;нами.</h2>
+      <p class="em">Відповімо протягом години. Передоплата 30&nbsp;%, решта при отриманні ключів. Безкоштовне скасування за 14 днів.</p>
+    </div>
+    <form class="book-form glass em" id="book-form">
+      <label class="field"><span class="caps">Кемпер</span>
+        <select name="camper" id="b-camper">
+          <option value="inii">Іній · від 4 900 ₴</option>
+          <option value="grafit">Графіт · від 4 600 ₴</option>
+          <option value="retro">Ретро ’74 · від 3 900 ₴</option>
+        </select>
+      </label>
+      <div class="row2">
+        <label class="field"><span class="caps">Заїзд</span><input type="date" name="from" required></label>
+        <label class="field"><span class="caps">Виїзд</span><input type="date" name="to" required></label>
+      </div>
+      <label class="field"><span class="caps">Телефон</span><input type="tel" name="phone" placeholder="+380" required></label>
+      <button class="btn btn-solid wide" type="submit">Перевірити дати <i>→</i></button>
+      <p class="form-ok" id="form-ok" hidden>Дякуємо! Ми зателефонуємо протягом години.</p>
+    </form>
+  </section>
+
+  <footer class="block foot" data-scene="night" data-fog="0.9" data-time="23:40" data-name="Ніч">
+    <div class="foot-top">
+      <span class="logo big em"><svg class="plai-mark" viewBox="-12 -172 864 190" aria-label="плай" role="img"><defs><mask id="plaiCut2" maskUnits="userSpaceOnUse" x="-20" y="-180" width="900" height="220"><rect x="-20" y="-180" width="900" height="220" fill="#fff"/><path d="M 726,-92 L 804,-92 L 820,-66 L 726,-66 Z" fill="#000"/><circle cx="740" cy="-22" r="19" fill="#000"/><circle cx="808" cy="-22" r="19" fill="#000"/></mask></defs><path d="M0,0 L0,-50 A50,50 0 0 1 100,-50 L100,-24 A24,24 0 0 0 124,0 C156,0 156,-100 200,-100 L200,-24 A24,24 0 0 0 224,0 L282,0 A50,50 0 0 1 282,-100 A50,50 0 0 1 332,-50 L332,-24 A24,24 0 0 0 356,0 A24,24 0 0 0 380,-24 L380,-100 L380,-50 A50,50 0 0 0 480,-50 L480,-100 L480,-24 A24,24 0 0 0 504,0 L850,0 M332,-100 L332,-50" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><path d="M408,-146 A22,22 0 0 0 452,-146" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><path mask="url(#plaiCut2)" fill="currentColor" d="M 712,-30 L 712,-96 Q 712,-106 722,-106 L 802,-106 Q 812,-106 817,-97 L 836,-62 L 836,-40 Q 836,-30 826,-30 Z"/><circle cx="740" cy="-22" r="14" fill="currentColor"/><circle cx="808" cy="-22" r="14" fill="currentColor"/></svg></span>
+      <nav><a href="#fleet">Кемпери</a><a href="#routes">Маршрути</a><a href="#how">Як це працює</a><a href="#book">Бронювання</a></nav>
+      <div class="foot-contact">
+        <span class="caps">Яремче, Івано-Франківська обл.</span>
+        <span class="caps">Щодня 9:00–21:00</span>
+      </div>
+    </div>
+    <div class="foot-bottom caps">
+      <span>© 2026 Плай. Вигаданий бренд, особистий проєкт.</span>
+      <span>Відео: Pexels, вільна ліцензія.</span>
+    </div>
+  </footer>
+</main>
+
+</body>
+</html>

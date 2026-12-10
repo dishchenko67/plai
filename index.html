@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://videos.pexels.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..600&family=Nunito+Sans:opsz,wdth,wght@6..12,75..125,300..800&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/main-CgqqljVA.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-DaquR-c8.css">
+  <script type="module" crossorigin src="./assets/main-LdH8HwBn.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-BG2QSp1W.css">
 </head>
 <body>
 
@@ -147,33 +147,58 @@
     <p class="caps eyebrow em">22:30 · Бронювання</p>
     <h2 class="em">Оберіть дати.<br>Світанок за&nbsp;нами.</h2>
     <p class="lede em">Відповімо протягом години. Передоплата 30&nbsp;%, решта при отриманні ключів. Безкоштовне скасування за 14 днів.</p>
-    <form class="book-form em" id="book-form" data-mode="book">
+    <div class="bk em" data-mode="book">
+    <form class="book-form" id="book-form" data-mode="book">
       <div class="bf-mode" role="tablist" aria-label="Що вам потрібно">
         <button type="button" role="tab" data-mode="book" aria-selected="true">Бронювання</button>
         <button type="button" role="tab" data-mode="route" aria-selected="false">Отримати маршрут</button>
       </div>
       <p class="bf-note" data-for="route">Безкоштовно і без бронювання: трек для навігатора, стоянки з водою, заправки й наші поради на кожен день. Надішлемо в месенджер.</p>
-      <label class="field" data-for="book"><span class="caps">Кемпер</span>
-        <select name="camper" id="b-camper">
-          <option value="inii">Іній · від 4 900 ₴</option>
-          <option value="grafit">Графіт · від 4 600 ₴</option>
-          <option value="retro">Ретро ’74 · від 3 900 ₴</option>
-        </select>
-      </label>
+      <fieldset class="field cmp" data-for="book"><legend class="caps">Кемпер</legend>
+        <div class="cmp-grid">
+          <label class="cmp-c"><input type="radio" name="camper" value="inii" checked>
+            <svg viewBox="0 0 64 30" aria-hidden="true"><path d="M8 3.5H42M12 3.5V6M38 3.5V6M10 25H4V8Q4 6 6 6H44Q47 6 49 9L54 15Q60 16 60 19V25H52A4 4 0 0 0 44 25H18A4 4 0 0 0 10 25M45 9.5H48L51.5 15H45ZM9 12H38V17H9Z"/><circle cx="14" cy="25" r="3"/><circle cx="48" cy="25" r="3"/></svg>
+            <span class="cmp-n">Іній</span><span class="cmp-p">від 4 900 ₴</span></label>
+          <label class="cmp-c"><input type="radio" name="camper" value="grafit">
+            <svg viewBox="0 0 64 30" aria-hidden="true"><path d="M10 25H4V8Q4 6 6 6H44Q47 6 49 9L54 15Q60 16 60 19V25H52A4 4 0 0 0 44 25H18A4 4 0 0 0 10 25M45 9.5H48L51.5 15H45ZM22 6V3.5H34V6"/><circle cx="14" cy="25" r="3"/><circle cx="48" cy="25" r="3"/></svg>
+            <span class="cmp-n">Графіт</span><span class="cmp-p">від 4 600 ₴</span></label>
+          <label class="cmp-c"><input type="radio" name="camper" value="retro">
+            <svg viewBox="0 0 64 30" aria-hidden="true"><path d="M10 25H7Q4 25 4 22V12Q4 7 9 7H53Q58 7 59 12L60 22Q60 25 57 25H52A4 4 0 0 0 44 25H18A4 4 0 0 0 10 25M4 16H60M9 10H21V14H9ZM25 10H37V14H25ZM41 10H53V14H41Z"/><circle cx="14" cy="25" r="3"/><circle cx="48" cy="25" r="3"/></svg>
+            <span class="cmp-n">Ретро ’74</span><span class="cmp-p">від 3 900 ₴</span></label>
+        </div>
+      </fieldset>
       <label class="field"><span class="caps">Маршрут</span>
         <select name="route" id="b-route"><option value="">Ще не обрали, порадьте</option></select>
       </label>
       <div class="row2" data-for="book">
-        <label class="field"><span class="caps">Заїзд</span><input type="date" name="from" required></label>
-        <label class="field"><span class="caps">Виїзд</span><input type="date" name="to" required></label>
+        <label class="field"><span class="caps">Заїзд</span><input type="date" name="from" id="b-from" required></label>
+        <label class="field"><span class="caps">Виїзд</span><input type="date" name="to" id="b-to" required></label>
       </div>
       <label class="field" data-for="route"><span class="caps">Куди надіслати</span>
-        <select name="via"><option>Telegram</option><option>Viber</option><option>WhatsApp</option></select>
+        <select name="via" id="b-via"><option>Telegram</option><option>Viber</option><option>WhatsApp</option></select>
       </label>
       <label class="field"><span class="caps">Телефон</span><input type="tel" name="phone" placeholder="+380" required></label>
       <button class="btn btn-solid wide" type="submit"><span data-for="book">Перевірити дати</span><span data-for="route">Отримати маршрут</span> <i>→</i></button>
       <p class="form-ok" id="form-ok" hidden></p>
     </form>
+    <aside class="ticket" id="ticket" aria-label="Ваш квиток">
+      <div class="tk-head">
+        <svg class="plai-mark" viewBox="-12 -172 504 190" aria-hidden="true"><path d="M0,0 L0,-50 A50,50 0 0 1 100,-50 L100,-24 A24,24 0 0 0 124,0 C156,0 156,-100 200,-100 L200,-24 A24,24 0 0 0 224,0 L282,0 A50,50 0 0 1 282,-100 A50,50 0 0 1 332,-50 L332,-24 A24,24 0 0 0 356,0 A24,24 0 0 0 380,-24 L380,-100 L380,-50 A50,50 0 0 0 480,-50 L480,-100 L480,0 M332,-100 L332,-50" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><path d="M408,-146 A22,22 0 0 0 452,-146" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="caps" id="tk-no">Квиток</span>
+      </div>
+      <div class="tk-way">
+        <div><span class="caps">Звідки</span><b id="tk-from">Яремче</b></div>
+        <i class="tk-line" aria-hidden="true"></i>
+        <div><span class="caps">Куди</span><b id="tk-to">Порадимо</b></div>
+      </div>
+      <dl class="tk-grid" id="tk-grid"></dl>
+      <div class="tk-tear" aria-hidden="true"></div>
+      <div class="tk-foot">
+        <div class="tk-sum"><span class="caps" id="tk-sum-l">Разом</span><b id="tk-sum">—</b><small id="tk-pre"></small></div>
+        <div class="tk-stamp" id="tk-stamp" aria-hidden="true"><span id="tk-stamp-t">Світанок<br>заброньовано</span></div>
+      </div>
+    </aside>
+    </div>
   </section>
 
   <footer class="block foot" data-scene="night" data-fog="0.95" data-time="23:40" data-name="Ніч">

@@ -4239,7 +4239,8 @@ varying vec3 vLn;`).replace(`#include <color_fragment>`,`#include <color_fragmen
         band += step(-1.38, c) * (1.0 - step(-1.18, c));
         band += step(-1.02, c) * (1.0 - step(-0.94, c));
         band *= step(vLp.z, -0.55) * step(0.5, vLp.y) * (1.0 - step(2.2, vLp.y));
-        float skirt = (1.0 - step(0.5, vLp.y)) * step(0.78, abs(vLp.x) + step(2.4, abs(vLp.z)));
+        // усе, що нижче 0.5 м, — темний обвіс, без винятків (інакше по краях і під порогом вилазять білі клаптики)
+        float skirt = 1.0 - step(0.5, vLp.y);
         float outward = step(0.0, vLn.x * sign(vLp.x));
         float k = clamp(band * side * outward + skirt, 0.0, 1.0) * ${n?`1.0`:`0.0`};
         diffuseColor.rgb = mix(diffuseColor.rgb, uStripe, k);

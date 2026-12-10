@@ -8,9 +8,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://videos.pexels.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..600&family=Nunito+Sans:opsz,wdth,wght@6..12,75..125,300..800&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/main-LdH8HwBn.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-BG2QSp1W.css">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..600&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="./assets/main-BRFB5lqv.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-DzT3v41T.css">
 </head>
 <body>
 
@@ -43,22 +43,17 @@
 <main>
   <!-- 06:40 світанок над туманом -->
   <section class="scene hero" id="top" data-scene="dawn" data-fog="0.12" data-time="06:40" data-name="Світанок">
+    <svg class="sky" id="sky-dawn"></svg>
     <div class="hero-sticky">
       <div class="hero-in">
         <p class="caps eyebrow em">06:40 · Чорногора · 1 480 м</p>
-        <h1 class="em">Тиша, яку можна<br>орендувати</h1>
+        <h1 class="em">Тиша, яку можна<br class="m-br"> орендувати</h1>
         <p class="lead em">Преміальні кемпери 4×4. Прокидаєтесь над туманом, там, де закінчується асфальт.</p>
         <div class="acts em">
           <a class="btn btn-solid" href="#fleet">Обрати кемпер <i>→</i></a>
           <a class="btn btn-line" href="#book" data-get-route>Отримати маршрут</a>
         </div>
       </div>
-      <div class="hero-foot em">
-        <div class="hf-l"><span class="caps">Координати</span><b>48°09′ пн. ш.</b><b>24°32′ сх. д.</b></div>
-        <div class="scroll-hint"><i></i><span class="caps">Гортайте день</span></div>
-        <div class="hf-r"><span class="caps">Зараз у Яремчі</span><b>+4°, туман у долинах</b><b>від 3 900 ₴ за добу</b></div>
-      </div>
-      <p class="portal-hint caps" id="portal-hint">Гортайте, щоб увійти в ранок<i></i></p>
     </div>
   </section>
 
@@ -92,6 +87,7 @@
           <canvas id="cam3d-canvas" aria-label="3D-модель кемпера, можна обертати"></canvas>
           <figcaption class="caps cam3d-hint"><span class="cam3d-load">Завантажуємо кемпер…</span><span class="cam3d-drag">Потягніть, щоб обернути</span></figcaption>
         </figure>
+        <div class="cut" id="cut" aria-hidden="true"></div>
         <button class="fl-arrow prev" id="f-prev" type="button" aria-label="Попередній кемпер"><i>←</i><span class="caps"></span></button>
         <button class="fl-arrow next" id="f-next" type="button" aria-label="Наступний кемпер"><span class="caps"></span><i>→</i></button>
       </div>
@@ -99,6 +95,7 @@
       <div class="fl-foot">
         <div class="fl-about"><span class="caps" id="f-line">Експедиція 4×4 · білий</span><p id="f-text"></p></div>
         <div class="fl-buy"><span class="caps">Від, за добу</span><b id="f-price">4 900 ₴</b></div>
+        <button class="btn btn-line" type="button" id="f-cut" aria-pressed="false"><span class="on-0">Подивитися всередину</span><span class="on-1">Повернути 3D</span></button>
         <a class="btn btn-ink" href="#book" id="f-book">Бронювати <i>→</i></a>
       </div>
     </div>
@@ -134,10 +131,6 @@
         </ol>
       </div>
       <figure class="win how-photo" data-clip="night"><video muted loop playsinline preload="none" aria-hidden="true"></video><figcaption class="caps">Вогники під смереками</figcaption></figure>
-      <div class="kit em">
-        <span class="caps kit-l">Вже в машині</span>
-        <div class="mq" id="mq" aria-label="Вже в машині: постіль і пледи, дрова і сокира, кавоварка, гірлянда, офлайн-карти, ланцюги, Starlink"></div>
-      </div>
     </div>
   </section>
 
@@ -201,7 +194,8 @@
     </div>
   </section>
 
-  <footer class="block foot" data-scene="night" data-fog="0.95" data-time="23:40" data-name="Ніч">
+  <footer class="block foot" data-scene="night" data-fog="0.95" data-time="21:10" data-name="Захід">
+    <svg class="sky" id="sky-dusk"></svg>
     <span class="logo big em"><svg class="plai-mark" viewBox="-12 -172 504 190" aria-label="плай" role="img"><path d="M0,0 L0,-50 A50,50 0 0 1 100,-50 L100,-24 A24,24 0 0 0 124,0 C156,0 156,-100 200,-100 L200,-24 A24,24 0 0 0 224,0 L282,0 A50,50 0 0 1 282,-100 A50,50 0 0 1 332,-50 L332,-24 A24,24 0 0 0 356,0 A24,24 0 0 0 380,-24 L380,-100 L380,-50 A50,50 0 0 0 480,-50 L480,-100 L480,0 M332,-100 L332,-50" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><path d="M408,-146 A22,22 0 0 0 452,-146" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
     <nav class="em"><a href="#fleet">Кемпери</a><a href="#routes">Маршрути</a><a href="#how">Як це працює</a><a href="#book">Бронювання</a></nav>
     <p class="foot-contact caps em">Яремче, Івано-Франківська обл. · Щодня 9:00–21:00</p>

@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://videos.pexels.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..600&family=Nunito+Sans:opsz,wdth,wght@6..12,75..125,300..800&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/main-dNdhxI8I.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-Cr1tHjkE.css">
+  <script type="module" crossorigin src="./assets/main-DQLyBUgM.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-2WTl-xgE.css">
 </head>
 <body>
 
@@ -35,6 +35,7 @@
   <div class="nav-right">
     <a class="btn btn-solid" href="#book">Забронювати</a>
   </div>
+  <i class="nav-prog" id="nav-prog" aria-hidden="true"></i>
 </header>
 
 <main>
@@ -89,20 +90,13 @@
       <canvas id="cam3d-canvas" aria-label="3D-модель кемпера, можна обертати"></canvas>
       <figcaption class="caps cam3d-hint"><span class="cam3d-load">Завантажуємо кемпер…</span><span class="cam3d-drag">← Потягніть, щоб обернути →</span></figcaption>
     </figure>
-    <div class="fleet-body em">
-      <p class="caps f-line" id="f-line">Експедиція 4×4</p>
-      <p class="f-text" id="f-text"></p>
-      <dl class="specs" id="f-spec"></dl>
-      <div class="price">
-        <span class="caps">Від, за добу</span><b id="f-price">4 900 ₴</b>
-        <a class="btn btn-ink" href="#book" id="f-book">Бронювати <i>→</i></a>
-      </div>
+    <div class="fpanel em" id="fpanel">
+      <div class="fp-name"><b id="f-name">Іній</b><span class="caps" id="f-line">Експедиція 4×4 · білий</span></div>
+      <dl class="fp-spec" id="f-spec"></dl>
+      <div class="fp-price"><span class="caps">Від, за добу</span><b id="f-price">4 900 ₴</b></div>
+      <a class="btn btn-ink" href="#book" id="f-book">Бронювати <i>→</i></a>
     </div>
-    <ul class="perks">
-      <li class="em"><b>600 Вт</b><span>сонячні панелі, п’ять днів без розетки</span></li>
-      <li class="em"><b>+21°</b><span>у салоні всю ніч, навіть коли надворі −20°</span></li>
-      <li class="em"><b>28 см</b><span>кліренс і повний привід для лісовозних доріг</span></li>
-    </ul>
+    <p class="f-text em" id="f-text"></p>
   </section>
 
   <!-- 13:10 стоянка біля озера -->
@@ -113,12 +107,17 @@
     <figure class="win" data-clip="lake"><video muted loop playsinline preload="none" aria-hidden="true"></video></figure>
   </section>
 
-  <!-- 15:00 маршрути -->
+  <!-- 15:00 маршрути: стрічка-подорож, гортаєте вниз — маршрути їдуть убік -->
   <section class="block routes" id="routes" data-scene="lake" data-fog="0.95" data-time="15:00" data-name="Маршрути">
-    <p class="caps eyebrow em">15:00 · Маршрути · 5 напрямків</p>
+    <p class="caps eyebrow em">Маршрути · 5 напрямків</p>
     <h2 class="em">Куди поїхати</h2>
-    <p class="lede em">Ми проїхали кожен маршрут самі й знаємо, де стати на ніч. Трек з точками ночівлі видаємо разом з ключами.</p>
-    <ol class="rlist" id="rlist"></ol>
+    <p class="lede em">Ми проїхали кожен маршрут самі. Трек із точками ночівлі видаємо разом із ключами.</p>
+    <div class="rs" id="rs">
+      <div class="rs-pin">
+        <div class="rs-track" id="rs-track"></div>
+        <div class="rs-foot"><span class="caps rs-count" id="rs-count">01 / 05</span><span class="rs-bar"><i id="rs-bar"></i></span><span class="caps rs-hint">Гортайте — маршрути їдуть убік</span></div>
+      </div>
+    </div>
   </section>
 
   <!-- 18:10 вечір -->

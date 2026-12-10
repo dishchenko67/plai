@@ -8,24 +8,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://videos.pexels.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..600&family=Manrope:wght@200..500&family=Nunito+Sans:opsz,wdth,wght@6..12,75..125,300..800&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/main-a7aSbO2r.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-BX8IvtK8.css">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..600&family=Nunito+Sans:opsz,wdth,wght@6..12,75..125,300..800&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="./assets/main-3N3g6uXe.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-9CG0Pkvf.css">
 </head>
 <body>
 
 <!-- один кінокадр на всю сторінку: відео + туман + світло доби -->
 <canvas id="film" aria-hidden="true"></canvas>
 
-<div class="intro" id="intro" aria-hidden="true">
-  <span class="intro-clock" id="intro-clock">05:58</span>
-  <span class="caps intro-sub">Карпати · жовтень</span>
-</div>
-
 <header class="nav" id="nav">
   <div class="nav-left">
     <a class="logo" href="#top"><svg class="plai-mark" viewBox="-12 -172 504 190" aria-label="плай" role="img"><path d="M0,0 L0,-50 A50,50 0 0 1 100,-50 L100,-24 A24,24 0 0 0 124,0 C156,0 156,-100 200,-100 L200,-24 A24,24 0 0 0 224,0 L282,0 A50,50 0 0 1 282,-100 A50,50 0 0 1 332,-50 L332,-24 A24,24 0 0 0 356,0 A24,24 0 0 0 380,-24 L380,-100 L380,-50 A50,50 0 0 0 480,-50 L480,-100 L480,0 M332,-100 L332,-50" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><path d="M408,-146 A22,22 0 0 0 452,-146" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    <span class="hud" id="hud" aria-hidden="true"><span class="hud-time" id="hud-time">06:40</span><span class="hud-track"><i id="hud-dot"></i></span><span class="caps hud-name" id="hud-name">Світанок</span></span>
+    <span class="hud" id="hud" aria-hidden="true"><span class="hud-time" id="hud-time">06:40</span><span class="hud-track"><i id="hud-dot"></i></span><span class="caps hud-part" id="hud-part">Світанок</span><span class="caps hud-name" id="hud-name">Світанок</span></span>
   </div>
   <nav class="links">
     <a href="#fleet">Кемпери</a>
@@ -43,12 +38,12 @@
   <section class="scene hero" id="top" data-scene="dawn" data-fog="0.12" data-time="06:40" data-name="Світанок">
     <div class="hero-sticky">
       <div class="hero-in">
-        <p class="caps eyebrow em">Чорногора · жовтень · 1 480 м</p>
+        <p class="caps eyebrow em">06:40 · Чорногора · 1 480 м</p>
         <h1 class="em">Тиша, яку можна<br>орендувати</h1>
         <p class="lead em">Преміальні кемпери 4×4. Прокидаєтесь над туманом, там, де закінчується асфальт.</p>
         <div class="acts em">
           <a class="btn btn-solid" href="#fleet">Обрати кемпер <i>→</i></a>
-          <a class="btn btn-line" href="#routes">Маршрути</a>
+          <a class="btn btn-line" href="#book" data-get-route>Отримати маршрут</a>
         </div>
       </div>
       <div class="hero-foot em">
@@ -63,12 +58,12 @@
   <!-- 07:40 туман піднімається -->
   <section class="block manifest" data-scene="dawn" data-fog="0.95" data-time="07:40" data-name="Ранок">
     <div class="mf mf-v">
-      <figure class="win mf-photo" data-clip="lake"><video muted loop playsinline preload="none" aria-hidden="true"></video><figcaption class="caps">13:10 · Галявина біля води</figcaption></figure>
+      <figure class="win mf-photo" data-clip="lake"><video muted loop playsinline preload="none" aria-hidden="true"></video><figcaption class="caps">Ранок на галявині біля води</figcaption></figure>
       <div class="mf-text">
         <p class="caps eyebrow em">07:40 · Яремче</p>
-        <p class="statement em">Плай — це прокат кемперів 4×4 у&nbsp;Яремчі. Ви&nbsp;обираєте день, ми&nbsp;даємо машину, яка його витримає: від туману на&nbsp;світанку до&nbsp;вогників під&nbsp;смереками.</p>
+        <p class="statement em">Плай — це прокат кемперів для гір у&nbsp;Яремчі. Ви&nbsp;обираєте день, ми&nbsp;даємо машину, яка його витримає: від туману на&nbsp;світанку до&nbsp;вогників під&nbsp;смереками.</p>
         <dl class="facts">
-          <div class="em"><dd data-count="3">3</dd><dt>кемпери 4×4, готові до гір</dt></div>
+          <div class="em"><dd data-count="3">3</dd><dt>кемпери: два 4×4 і ретро ’74</dt></div>
           <div class="em"><dd data-count="5">5</dd><dt>маршрутів, які ми проїхали самі</dt></div>
           <div class="em"><dd data-count="5">5</dd><dt>днів без розетки на одній зарядці</dt></div>
           <div class="em"><dd>24/7</dd><dt>на зв’язку, поки ви в дорозі</dt></div>
@@ -105,7 +100,7 @@
 
   <!-- 15:00 маршрути: стрічка-подорож, гортаєте вниз — маршрути їдуть убік -->
   <section class="block routes" id="routes" data-scene="lake" data-fog="0.95" data-time="15:00" data-name="Маршрути">
-    <p class="caps eyebrow em">Маршрути · 5 напрямків</p>
+    <p class="caps eyebrow em">15:00 · Маршрути · 5 напрямків</p>
     <h2 class="em">Куди поїхати</h2>
     <p class="lede em">Ми проїхали кожен маршрут самі. Трек із точками ночівлі видаємо разом із ключами.</p>
     <div class="rs" id="rs">
@@ -127,12 +122,10 @@
         <li class="em"><span class="num">2</span><h3>Ми готуємо машину</h3><p>Заправлена, вимита, з дровами, постіллю і треком в офлайн-картах. Інструктаж займає двадцять хвилин.</p></li>
         <li class="em"><span class="num">3</span><h3>Їдете в гори</h3><p>Забираєте в Яремчі або ми доставляємо кемпер до Івано-Франківська. На зв’язку цілодобово.</p></li>
       </ol>
-      <figure class="win how-photo" data-clip="night"><video muted loop playsinline preload="none" aria-hidden="true"></video><figcaption class="caps">21:30 · Вечір, заради якого все це</figcaption></figure>
+      <figure class="win how-photo" data-clip="night"><video muted loop playsinline preload="none" aria-hidden="true"></video><figcaption class="caps">Вогники під смереками</figcaption></figure>
     </div>
-    <div class="incl em">
-      <span class="caps">Вже в машині</span>
-      <ul><li>Постіль і пледи</li><li>Дрова і сокира</li><li>Кавоварка</li><li>Гірлянда</li><li>Офлайн-карти</li><li>Ланцюги</li><li>Starlink</li></ul>
-    </div>
+    <div class="incl em"><span class="caps">Вже в машині</span></div>
+    <div class="mq em" id="mq" aria-label="Вже в машині: постіль і пледи, дрова і сокира, кавоварка, гірлянда, офлайн-карти, ланцюги, Starlink"></div>
   </section>
 
 
@@ -141,21 +134,32 @@
     <p class="caps eyebrow em">22:30 · Бронювання</p>
     <h2 class="em">Оберіть дати.<br>Світанок за&nbsp;нами.</h2>
     <p class="lede em">Відповімо протягом години. Передоплата 30&nbsp;%, решта при отриманні ключів. Безкоштовне скасування за 14 днів.</p>
-    <form class="book-form em" id="book-form">
-      <label class="field"><span class="caps">Кемпер</span>
+    <form class="book-form em" id="book-form" data-mode="book">
+      <div class="bf-mode" role="tablist" aria-label="Що вам потрібно">
+        <button type="button" role="tab" data-mode="book" aria-selected="true">Бронювання</button>
+        <button type="button" role="tab" data-mode="route" aria-selected="false">Отримати маршрут</button>
+      </div>
+      <p class="bf-note" data-for="route">Безкоштовно і без бронювання: трек для навігатора, стоянки з водою, заправки й наші поради на кожен день. Надішлемо в месенджер.</p>
+      <label class="field" data-for="book"><span class="caps">Кемпер</span>
         <select name="camper" id="b-camper">
           <option value="inii">Іній · від 4 900 ₴</option>
           <option value="grafit">Графіт · від 4 600 ₴</option>
           <option value="retro">Ретро ’74 · від 3 900 ₴</option>
         </select>
       </label>
-      <div class="row2">
+      <label class="field"><span class="caps">Маршрут</span>
+        <select name="route" id="b-route"><option value="">Ще не обрали, порадьте</option></select>
+      </label>
+      <div class="row2" data-for="book">
         <label class="field"><span class="caps">Заїзд</span><input type="date" name="from" required></label>
         <label class="field"><span class="caps">Виїзд</span><input type="date" name="to" required></label>
       </div>
+      <label class="field" data-for="route"><span class="caps">Куди надіслати</span>
+        <select name="via"><option>Telegram</option><option>Viber</option><option>WhatsApp</option></select>
+      </label>
       <label class="field"><span class="caps">Телефон</span><input type="tel" name="phone" placeholder="+380" required></label>
-      <button class="btn btn-solid wide" type="submit">Перевірити дати <i>→</i></button>
-      <p class="form-ok" id="form-ok" hidden>Дякуємо! Ми зателефонуємо протягом години.</p>
+      <button class="btn btn-solid wide" type="submit"><span data-for="book">Перевірити дати</span><span data-for="route">Отримати маршрут</span> <i>→</i></button>
+      <p class="form-ok" id="form-ok" hidden></p>
     </form>
   </section>
 

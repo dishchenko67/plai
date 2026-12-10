@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://videos.pexels.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..600&family=Manrope:wght@200..500&family=Nunito+Sans:opsz,wdth,wght@6..12,75..125,300..800&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/main-CHA3WzQ4.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-BcyY6J6j.css">
+  <script type="module" crossorigin src="./assets/main-DnLUJCg3.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-C7uzNCqX.css">
 </head>
 <body>
 
@@ -52,10 +52,9 @@
         </div>
       </div>
       <div class="hero-foot em">
-        <div><span class="caps">Координати</span><b>48°09′ пн. ш. · 24°32′ сх. д.</b></div>
-        <div><span class="caps">Зараз</span><b>+4°, туман у долинах</b></div>
-        <div><span class="caps">Від</span><b>3 900 ₴ / доба</b></div>
-        <div class="scroll-hint"><span class="caps">Гортайте день</span><i></i></div>
+        <div class="hf-l"><span class="caps">Координати</span><b>48°09′ пн. ш.</b><b>24°32′ сх. д.</b></div>
+        <div class="scroll-hint"><i></i><span class="caps">Гортайте день</span></div>
+        <div class="hf-r"><span class="caps">Зараз у Яремчі</span><b>+4°, туман у долинах</b><b>від 3 900 ₴ за добу</b></div>
       </div>
       <p class="portal-hint caps" id="portal-hint">Гортайте, щоб увійти в ранок<i></i></p>
     </div>
@@ -63,14 +62,18 @@
 
   <!-- 07:40 туман піднімається -->
   <section class="block manifest" data-scene="dawn" data-fog="0.95" data-time="07:40" data-name="Ранок">
-    <p class="caps eyebrow em">07:40 · Яремче</p>
-    <p class="statement em">Плай — це прокат кемперів 4×4 у&nbsp;Яремчі. Ви&nbsp;обираєте день, ми&nbsp;даємо машину, яка його витримає: від туману на&nbsp;світанку до&nbsp;вогників під&nbsp;смереками.</p>
-    <dl class="facts">
-      <div class="em"><dt class="caps">Кемперів</dt><dd data-count="3">3</dd></div>
-      <div class="em"><dt class="caps">Маршрутів</dt><dd data-count="5">5</dd></div>
-      <div class="em"><dt class="caps">Без розетки</dt><dd><span data-count="5">5</span> днів</dd></div>
-      <div class="em"><dt class="caps">На зв’язку</dt><dd>24/7</dd></div>
-    </dl>
+    <div class="mf">
+      <div class="mf-text">
+        <p class="caps eyebrow em">07:40 · Яремче</p>
+        <p class="statement em">Плай — це прокат кемперів 4×4 у&nbsp;Яремчі. Ви&nbsp;обираєте день, ми&nbsp;даємо машину, яка його витримає: від туману на&nbsp;світанку до&nbsp;вогників під&nbsp;смереками.</p>
+      </div>
+      <dl class="facts">
+        <div class="em"><dd data-count="3">3</dd><dt>кемпери 4×4, готові до гір</dt></div>
+        <div class="em"><dd data-count="5">5</dd><dt>маршрутів, які ми проїхали самі</dt></div>
+        <div class="em"><dd data-count="5">5</dd><dt>днів без розетки на одній зарядці</dt></div>
+        <div class="em"><dd>24/7</dd><dt>на зв’язку, поки ви в дорозі</dt></div>
+      </dl>
+    </div>
   </section>
 
   <!-- 09:20 дорога -->
@@ -190,6 +193,7 @@
     </div>
   </footer>
 </main>
+<button class="to-top" id="to-top" type="button" aria-label="Повернутися нагору">↑</button>
 
 
 </body>

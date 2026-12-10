@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://videos.pexels.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..600&family=Nunito+Sans:opsz,wdth,wght@6..12,75..125,300..800&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/main-DGfemmRX.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-CYtMDix9.css">
+  <script type="module" crossorigin src="./assets/main-B2zz51gn.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-BUBa-3hN.css">
 </head>
 <body>
 
@@ -20,18 +20,26 @@
 <header class="nav" id="nav">
   <div class="nav-left">
     <a class="logo" href="#top"><svg class="plai-mark" viewBox="-12 -172 504 190" aria-label="плай" role="img"><path d="M0,0 L0,-50 A50,50 0 0 1 100,-50 L100,-24 A24,24 0 0 0 124,0 C156,0 156,-100 200,-100 L200,-24 A24,24 0 0 0 224,0 L282,0 A50,50 0 0 1 282,-100 A50,50 0 0 1 332,-50 L332,-24 A24,24 0 0 0 356,0 A24,24 0 0 0 380,-24 L380,-100 L380,-50 A50,50 0 0 0 480,-50 L480,-100 L480,0 M332,-100 L332,-50" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><path d="M408,-146 A22,22 0 0 0 452,-146" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    <span class="hud" id="hud" aria-hidden="true"><span class="hud-time" id="hud-time">06:40</span><span class="hud-track"><i id="hud-dot"></i></span><span class="caps hud-part" id="hud-part">Світанок</span><span class="caps hud-name" id="hud-name">Світанок</span></span>
   </div>
-  <nav class="links">
-    <a href="#fleet">Кемпери</a>
-    <a href="#routes">Маршрути</a>
-    <a href="#how">Як це працює</a>
-  </nav>
+  <div class="nav-mid">
+  <span class="hud" id="hud" aria-hidden="true"><span class="hud-time" id="hud-time">06:40</span><span class="hud-track"><i id="hud-dot"></i></span><span class="caps hud-part" id="hud-part">Світанок</span><span class="caps hud-name" id="hud-name">Світанок</span></span>
+  </div>
   <div class="nav-right">
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="mb-open">Меню</span><span class="mb-close">Закрити</span></button>
     <a class="btn btn-solid" href="#book">Забронювати</a>
   </div>
   <i class="nav-prog" id="nav-prog" aria-hidden="true"></i>
 </header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu-in" aria-label="Розділи">
+    <a href="#top"><span class="menu-t">06:40</span><span class="menu-n">Початок</span></a>
+    <a href="#fleet"><span class="menu-t">10:30</span><span class="menu-n">Кемпери</span></a>
+    <a href="#routes"><span class="menu-t">15:00</span><span class="menu-n">Маршрути</span></a>
+    <a href="#how"><span class="menu-t">19:00</span><span class="menu-n">Як це працює</span></a>
+    <a href="#book"><span class="menu-t">22:30</span><span class="menu-n">Бронювання</span></a>
+  </nav>
+</div>
 
 <main>
   <!-- 06:40 світанок над туманом -->

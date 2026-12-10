@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://videos.pexels.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..600&family=Nunito+Sans:opsz,wdth,wght@6..12,75..125,300..800&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/main-DQLyBUgM.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-2WTl-xgE.css">
+  <script type="module" crossorigin src="./assets/main-MY9M289Z.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-DDL3cmsF.css">
 </head>
 <body>
 
@@ -85,18 +85,24 @@
   <section class="block fleet" id="fleet" data-scene="road" data-fog="0.95" data-time="10:30" data-name="Кемпери">
     <p class="caps eyebrow em">10:30 · Автопарк · 3 кемпери</p>
     <h2 class="em">Ваш дім<br>на ці&nbsp;дні</h2>
-    <div class="tabs em" id="tabs" role="tablist"></div>
-    <figure class="cam3d em" id="cam3d">
-      <canvas id="cam3d-canvas" aria-label="3D-модель кемпера, можна обертати"></canvas>
-      <figcaption class="caps cam3d-hint"><span class="cam3d-load">Завантажуємо кемпер…</span><span class="cam3d-drag">← Потягніть, щоб обернути →</span></figcaption>
-    </figure>
-    <div class="fpanel em" id="fpanel">
-      <div class="fp-name"><b id="f-name">Іній</b><span class="caps" id="f-line">Експедиція 4×4 · білий</span></div>
-      <dl class="fp-spec" id="f-spec"></dl>
-      <div class="fp-price"><span class="caps">Від, за добу</span><b id="f-price">4 900 ₴</b></div>
-      <a class="btn btn-ink" href="#book" id="f-book">Бронювати <i>→</i></a>
+    <div class="showroom em" id="showroom">
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <div class="stage">
+        <span class="fl-ghost" id="f-ghost" aria-hidden="true">Іній</span>
+        <figure class="cam3d" id="cam3d">
+          <canvas id="cam3d-canvas" aria-label="3D-модель кемпера, можна обертати"></canvas>
+          <figcaption class="caps cam3d-hint"><span class="cam3d-load">Завантажуємо кемпер…</span><span class="cam3d-drag">Потягніть, щоб обернути</span></figcaption>
+        </figure>
+        <button class="fl-arrow prev" id="f-prev" type="button" aria-label="Попередній кемпер"><i>←</i><span class="caps"></span></button>
+        <button class="fl-arrow next" id="f-next" type="button" aria-label="Наступний кемпер"><span class="caps"></span><i>→</i></button>
+      </div>
+      <dl class="fl-spec" id="f-spec"></dl>
+      <div class="fl-foot">
+        <div class="fl-about"><span class="caps" id="f-line">Експедиція 4×4 · білий</span><p id="f-text"></p></div>
+        <div class="fl-buy"><span class="caps">Від, за добу</span><b id="f-price">4 900 ₴</b></div>
+        <a class="btn btn-ink" href="#book" id="f-book">Бронювати <i>→</i></a>
+      </div>
     </div>
-    <p class="f-text em" id="f-text"></p>
   </section>
 
   <!-- 13:10 стоянка біля озера -->
